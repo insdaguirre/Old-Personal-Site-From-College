@@ -1,145 +1,145 @@
 {
-  "last_updated": "2026-12-16T10:36:49.490419+00:00",
+  "last_updated": "2026-12-17T03:56:19.731764+00:00",
   "stocks": [
     {
       "symbol": "AAPL",
-      "price": NaN,
-      "change": NaN,
-      "change_percent": NaN,
-      "previous_close": 332.67
+      "price": 326.57,
+      "change": -1.11,
+      "change_percent": -0.34,
+      "previous_close": 327.68
     },
     {
       "symbol": "MSFT",
-      "price": NaN,
-      "change": NaN,
-      "change_percent": NaN,
-      "previous_close": 428.19
+      "price": 422.29,
+      "change": 0.01,
+      "change_percent": 0.0,
+      "previous_close": 422.28
     },
     {
       "symbol": "AMZN",
-      "price": NaN,
-      "change": NaN,
-      "change_percent": NaN,
-      "previous_close": 253.28
+      "price": 250.29,
+      "change": -0.58,
+      "change_percent": -0.23,
+      "previous_close": 250.87
     },
     {
       "symbol": "GOOGL",
-      "price": NaN,
-      "change": NaN,
-      "change_percent": NaN,
-      "previous_close": 266.59
+      "price": 266.0,
+      "change": 3.43,
+      "change_percent": 1.31,
+      "previous_close": 262.57
     },
     {
       "symbol": "NVDA",
-      "price": NaN,
-      "change": NaN,
-      "change_percent": NaN,
-      "previous_close": 123.62
+      "price": 123.28,
+      "change": 4.06,
+      "change_percent": 3.41,
+      "previous_close": 119.22
     },
     {
       "symbol": "META",
-      "price": NaN,
-      "change": NaN,
-      "change_percent": NaN,
-      "previous_close": 659.14
+      "price": 677.91,
+      "change": 20.19,
+      "change_percent": 3.07,
+      "previous_close": 657.72
     },
     {
       "symbol": "TSLA",
-      "price": NaN,
-      "change": NaN,
-      "change_percent": NaN,
-      "previous_close": 362.57
+      "price": 363.56,
+      "change": -2.62,
+      "change_percent": -0.72,
+      "previous_close": 366.18
     },
     {
       "symbol": "BRK-B",
-      "price": NaN,
-      "change": NaN,
-      "change_percent": NaN,
-      "previous_close": 561.38
+      "price": 558.17,
+      "change": 3.92,
+      "change_percent": 0.71,
+      "previous_close": 554.25
     },
     {
       "symbol": "JPM",
-      "price": NaN,
-      "change": NaN,
-      "change_percent": NaN,
-      "previous_close": 294.09
+      "price": 292.01,
+      "change": 1.6,
+      "change_percent": 0.55,
+      "previous_close": 290.41
     },
     {
       "symbol": "V",
-      "price": NaN,
-      "change": NaN,
-      "change_percent": NaN,
-      "previous_close": 428.69
+      "price": 418.96,
+      "change": 1.9,
+      "change_percent": 0.46,
+      "previous_close": 417.06
     },
     {
       "symbol": "MA",
-      "price": NaN,
-      "change": NaN,
-      "change_percent": NaN,
-      "previous_close": 656.65
+      "price": 642.64,
+      "change": 2.76,
+      "change_percent": 0.43,
+      "previous_close": 639.88
     },
     {
       "symbol": "JNJ",
-      "price": NaN,
-      "change": NaN,
-      "change_percent": NaN,
-      "previous_close": 259.54
+      "price": 253.5,
+      "change": -2.17,
+      "change_percent": -0.85,
+      "previous_close": 255.67
     },
     {
       "symbol": "UNH",
-      "price": NaN,
-      "change": NaN,
-      "change_percent": NaN,
-      "previous_close": 339.82
+      "price": 338.88,
+      "change": 1.12,
+      "change_percent": 0.33,
+      "previous_close": 337.76
     },
     {
       "symbol": "XOM",
-      "price": NaN,
-      "change": NaN,
-      "change_percent": NaN,
-      "previous_close": 151.23
+      "price": 146.9,
+      "change": 0.27,
+      "change_percent": 0.18,
+      "previous_close": 146.63
     },
     {
       "symbol": "WMT",
-      "price": NaN,
-      "change": NaN,
-      "change_percent": NaN,
-      "previous_close": 122.6
+      "price": 119.43,
+      "change": -0.93,
+      "change_percent": -0.77,
+      "previous_close": 120.36
     },
     {
       "symbol": "PG",
-      "price": NaN,
-      "change": NaN,
-      "change_percent": NaN,
-      "previous_close": 172.72
+      "price": 172.78,
+      "change": 0.94,
+      "change_percent": 0.55,
+      "previous_close": 171.84
     },
     {
       "symbol": "DIS",
-      "price": NaN,
-      "change": NaN,
-      "change_percent": NaN,
-      "previous_close": 132.21
+      "price": 126.24,
+      "change": -2.48,
+      "change_percent": -1.93,
+      "previous_close": 128.72
     },
     {
       "symbol": "NFLX",
-      "price": NaN,
-      "change": NaN,
-      "change_percent": NaN,
-      "previous_close": 59.41
+      "price": 59.6,
+      "change": 1.03,
+      "change_percent": 1.76,
+      "previous_close": 58.57
     },
     {
       "symbol": "TSM",
-      "price": NaN,
-      "change": NaN,
-      "change_percent": NaN,
-      "previous_close": 323.2
+      "price": 333.4,
+      "change": 15.99,
+      "change_percent": 5.04,
+      "previous_close": 317.41
     },
     {
       "symbol": "BAC",
-      "price": NaN,
-      "change": NaN,
-      "change_percent": NaN,
-      "previous_close": 44.26
+      "price": 44.78,
+      "change": 0.57,
+      "change_percent": 1.29,
+      "previous_close": 44.21
     }
   ]
 }
